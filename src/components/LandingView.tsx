@@ -3810,7 +3810,7 @@ export default function LandingView({
                     styleKey: "heroTitle",
                   })
                 }
-                style={{
+                style={{ textAlign: "center",
                   lineHeight: 1.22,
                   ...getTextCss(
                     "heroTitle",
