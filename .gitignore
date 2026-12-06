@@ -1,3 +1,9 @@
 node_modules  
 .next  
 .env 
+sohoj_backup.json 
+export-data.mjs 
+sohoj_backup.json 
+export-data.mjs 
+import-data.mjs 
+drizzle.config.json 
